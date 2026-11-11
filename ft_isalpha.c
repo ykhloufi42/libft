@@ -12,26 +12,31 @@
 
 #include <stdio.h>
 
-int ft_isalpha(int c)
+int	ft_isalpha(int c)
 {
-    if((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z'))
-    {
-        return (1);
-    } else {
-        return (0);
-    }
+	if ((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z'))
+	{
+		return (1);
+	}
+	else
+	{
+		return (0);
+	}
 }
 
-int main()
+int	main(void)
 {
-    char c = 'a';
+	char	c;
 
-    if(ft_isalpha(c))
-    {
-        printf("Le caractere (%c) est bien une lettre de l'alphabet", c);
-    }else {
-        printf("Le caractere (%c) n'est pas une lettre de l'alphabet", c);
-    }
-    printf("\n");
-    return (0);
+	c = 'a';
+	if (ft_isalpha(c))
+	{
+		printf("Le caractere (%c) est bien une lettre de l'alphabet", c);
+	}
+	else
+	{
+		printf("Le caractere (%c) n'est pas une lettre de l'alphabet", c);
+	}
+	printf("\n");
+	return (0);
 }

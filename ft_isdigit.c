@@ -12,26 +12,31 @@
 
 #include <stdio.h>
 
-int ft_isdigit(int c)
+int	ft_isdigit(int c)
 {
-    if((c >= '0' && c <= '9'))
-    {
-        return (1);
-    } else {
-        return (0);
-    }
+	if ((c >= '0' && c <= '9'))
+	{
+		return (1);
+	}
+	else
+	{
+		return (0);
+	}
 }
 
-int main()
+int	main(void)
 {
-    char c = 'u';
+	char	c;
 
-    if(ft_isdigit(c))
-    {
-        printf("Le caractere (%c) est bien un nombre", c);
-    }else {
-        printf("Le caractere (%c) n'est pas un nombre", c);
-    }
-    printf("\n");
-    return (0);
+	c = 'u';
+	if (ft_isdigit(c))
+	{
+		printf("Le caractere (%c) est bien un nombre", c);
+	}
+	else
+	{
+		printf("Le caractere (%c) n'est pas un nombre", c);
+	}
+	printf("\n");
+	return (0);
 }

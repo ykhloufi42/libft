@@ -12,26 +12,32 @@
 
 #include <stdio.h>
 
-int ft_isalnum(int c)
+int	ft_isalnum(int c)
 {
-    if((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z') || (c >= '0' && c <= '9'))
-    {
-        return (1);
-    } else {
-        return (0);
-    }
+	if ((c >= 'A' && c <= 'Z') || (c >= 'a' && c <= 'z')
+		|| (c >= '0' && c <= '9'))
+	{
+		return (1);
+	}
+	else
+	{
+		return (0);
+	}
 }
 
-int main()
+int	main(void)
 {
-    char c = '-';
+	char	c;
 
-    if(ft_isalnum(c))
-    {
-        printf("Le caractere (%c) est bien un caractere alphanumerique", c);
-    }else {
-        printf("Le caractere (%c) n'est pas un caractere alphanumerique", c);
-    }
-    printf("\n");
-    return (0);
+	c = '-';
+	if (ft_isalnum(c))
+	{
+		printf("Le caractere (%c) est bien un caractere alphanumerique", c);
+	}
+	else
+	{
+		printf("Le caractere (%c) n'est pas un caractere alphanumerique", c);
+	}
+	printf("\n");
+	return (0);
 }
