@@ -24,7 +24,7 @@ int	ft_isascii(int c)
 	}
 }
 
-int	main(void)
+/*int	main(void)
 {
 	int	c;
 
@@ -39,4 +39,4 @@ int	main(void)
 	}
 	printf("\n");
 	return (0);
-}
+}*/

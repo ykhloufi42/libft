@@ -12,7 +12,7 @@
 
 #include <stdio.h>
 
-int	ft_strlen(char *str)
+size_t	ft_strlen(const char *str)
 {
 	int	i;
 
@@ -22,7 +22,7 @@ int	ft_strlen(char *str)
 	return (i);
 }
 
-int	main(void)
+/*int	main(void)
 {
 	char	*str;
 	int		size;
@@ -32,4 +32,4 @@ int	main(void)
 	printf("La longueur de la chaine (%s) est de (%d) caractere", str, size);
 	printf("\n");
 	return (0);
-}
+}*/

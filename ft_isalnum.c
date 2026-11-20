@@ -25,7 +25,7 @@ int	ft_isalnum(int c)
 	}
 }
 
-int	main(void)
+/*int	main(void)
 {
 	char	c;
 
@@ -40,4 +40,4 @@ int	main(void)
 	}
 	printf("\n");
 	return (0);
-}
+}*/

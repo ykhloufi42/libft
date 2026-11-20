@@ -19,7 +19,7 @@ int	ft_tolower(int c)
 	return (c);
 }
 
-int	main(void)
+/*int	main(void)
 {
 	char	c;
 
@@ -28,4 +28,4 @@ int	main(void)
 	printf("Le caractere (%c) majuscule est maintenant en minuscule", c);
 	printf("\n");
 	return (0);
-}
+}*/
