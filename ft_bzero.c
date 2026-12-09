@@ -22,8 +22,6 @@ void	ft_bzero(void *s, size_t n)
 	char	str[] = "Bonjour";
 
 	ft_bzero(str, 3);
-	// Les 3 premières cases contiennent maintenant '\0' (0)
-	// La 4ème case (index 3) contient toujours 'j' !
 	printf("Idx 0 = %d | Idx 3 = '%c' | Suite = %s\n", str[0], str[3], &str[3]);
 	return (0);
 }*/

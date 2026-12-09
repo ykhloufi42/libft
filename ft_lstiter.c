@@ -23,7 +23,6 @@ void	ft_lstiter(t_list *lst, void (*f)(void *))
 	}
 }
 
-// Petite fonction de test qui met une chaine en majuscules
 /*void	f_majuscule(void *content)
 {
 	char	*str;
@@ -44,13 +43,11 @@ void	ft_lstiter(t_list *lst, void (*f)(void *))
 	t_list	*liste;
 
 	liste = NULL;
-	// On utilise ft_strdup pour que les chaines soient modifiables
 	ft_lstadd_back(&liste, ft_lstnew(ft_strdup("wagon un")));
 	ft_lstadd_back(&liste, ft_lstnew(ft_strdup("wagon deux")));
 	ft_lstadd_back(&liste, ft_lstnew(ft_strdup("wagon trois")));
 	printf("Avant : %s -> %s -> %s\n", (char *)liste->content,
 		(char *)liste->next->content, (char *)liste->next->next->content);
-	// On applique f_majuscule sur toute la liste
 	ft_lstiter(liste, &f_majuscule);
 	printf("Apres : %s -> %s -> %s\n", (char *)liste->content,
 		(char *)liste->next->content, (char *)liste->next->next->content);

@@ -32,13 +32,11 @@ void	ft_lstclear(t_list **lst, void (*del)(void *))
 	t_list	*liste;
 
 	liste = NULL;
-	// On cree 3 wagons avec du texte alloue via ft_strdup
 	ft_lstadd_back(&liste, ft_lstnew(ft_strdup("Wagon 1")));
 	ft_lstadd_back(&liste, ft_lstnew(ft_strdup("Wagon 2")));
 	ft_lstadd_back(&liste, ft_lstnew(ft_strdup("Wagon 3")));
 	printf("Avant clear : liste = %p, premier = %s\n",
 		(void *)liste, (char *)liste->content);
-	// On supprime toute la liste
 	ft_lstclear(&liste, &free);
 	printf("Apres clear : liste = %p\n", (void *)liste);
 	return (0);

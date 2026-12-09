@@ -57,8 +57,8 @@ char	*ft_itoa(int n)
 	return (str);
 }
 
-// #include <limits.h>
-/*int	main(void)
+/* #include <limits.h>
+int	main(void)
 {
 	char	*res;
 

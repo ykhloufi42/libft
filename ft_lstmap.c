@@ -63,13 +63,11 @@ int	main(void)
 	originale = NULL;
 	ft_lstadd_back(&originale, ft_lstnew(ft_strdup("wagon un")));
 	ft_lstadd_back(&originale, ft_lstnew(ft_strdup("wagon deux")));
-	// On cree la nouvelle liste transformee
 	copie_maj = ft_lstmap(originale, &f_dup_majuscule, &free);
 	printf("Originale (intacte) : %s -> %s\n",
 		(char *)originale->content, (char *)originale->next->content);
 	printf("Nouvelle (mappee)   : %s -> %s\n",
 		(char *)copie_maj->content, (char *)copie_maj->next->content);
-	// On nettoie les deux listes separement
 	ft_lstclear(&originale, &free);
 	ft_lstclear(&copie_maj, &free);
 	return (0);
